@@ -1,0 +1,16 @@
+student_id,name,study_hours,attendance,math_score,science_score,english_score
+1,Aarav,2,85,75,80,70
+2,Diya,4,90,88,92,85
+3,Rohan,1,65,55,60,58
+4,Sana,5,95,92,90,94
+5,Aditya,3,80,78,75,82
+6,Neha,6,98,95,96,93
+7,Om,2,70,65,68,72
+8,Priya,4,88,85,89,90
+9, Rahul,1,60,50,55,52
+10,Anaya,5,92,94,91,96
+11,Ved,3,75,72,70,74
+12,Isha,6,96,90,95,97
+13,Kabir,2,68,62,65,60
+14,Meera,4,85,88,84,87
+15,Arjun,3,78,80,76,79
